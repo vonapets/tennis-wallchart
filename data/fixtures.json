@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T18:47:51+00:00",
+ "generated": "2026-12-07T02:44:14+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -2877,17 +2877,17 @@
    "projected": true
   },
   {
-   "key": "wta:528:2027-04-05",
+   "key": "wta:528:2027-04-06",
    "name": "Upper Austria Ladies Linz",
    "tour": "WTA",
    "tier": "WTA 500",
    "venue": "Linz, AUT",
    "city": "Linz",
-   "start": "2027-04-05",
+   "start": "2027-04-06",
    "end": "2027-04-11",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 28,
+   "prize": 1206446,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3001,8 +3001,8 @@
    "start": "2027-04-12",
    "end": "2027-04-18",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 32,
+   "prize": 291847,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3038,8 +3038,8 @@
    "start": "2027-04-12",
    "end": "2027-04-18",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 28,
+   "prize": 1206446,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3084,8 +3084,8 @@
    "start": "2027-04-20",
    "end": "2027-05-02",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 96,
+   "prize": 9643464,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3144,6 +3144,52 @@
    "projected": true
   },
   {
+   "key": "proj:wta:2081:2026-04-27",
+   "name": "Catalonia Open Solgiron\u00e8s",
+   "tour": "WTA",
+   "tier": "WTA 125",
+   "venue": "La Bisbal D'Empord\u00e1, ESP",
+   "city": "La Bisbal D'Empord\u00e1",
+   "start": "2027-04-26",
+   "end": "2027-05-02",
+   "surface": "Clay",
+   "draw": 32,
+   "prize": 115000,
+   "start_source": "projected",
+   "src": "api.wtatennis.com",
+   "tours": [
+    "WTA"
+   ],
+   "tiers": {
+    "WTA": "WTA 125"
+   },
+   "headline_tier": "WTA 125",
+   "projected": true
+  },
+  {
+   "key": "proj:wta:2034:2026-04-27",
+   "name": "L'Open 35 de Saint Malo",
+   "tour": "WTA",
+   "tier": "WTA 125",
+   "venue": "Saint Malo, FRA",
+   "city": "Saint Malo",
+   "start": "2027-04-26",
+   "end": "2027-05-02",
+   "surface": "Clay",
+   "draw": 32,
+   "prize": 115000,
+   "start_source": "projected",
+   "src": "api.wtatennis.com",
+   "tours": [
+    "WTA"
+   ],
+   "tiers": {
+    "WTA": "WTA 125"
+   },
+   "headline_tier": "WTA 125",
+   "projected": true
+  },
+  {
    "key": "proj:chal:Open Aix Provence:2026-04-27",
    "name": "Open Aix Provence",
    "tour": "Challenger",
@@ -3181,8 +3227,8 @@
    "start": "2027-04-27",
    "end": "2027-05-02",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 32,
+   "prize": 291847,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3250,8 +3296,8 @@
    "start": "2027-05-04",
    "end": "2027-05-16",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 96,
+   "prize": 9643464,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3425,8 +3471,8 @@
    "start": "2027-05-16",
    "end": "2027-05-22",
    "surface": "Clay",
-   "draw": 0,
-   "prize": 0,
+   "draw": 28,
+   "prize": 1206446,
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
@@ -3448,7 +3494,7 @@
    "start": "2027-05-23",
    "end": "2027-06-06",
    "surface": "Clay",
-   "draw": 0,
+   "draw": 128,
    "prize": 0,
    "start_source": "official",
    "src": "api.wtatennis.com",
@@ -3670,15 +3716,6 @@
    "tiers": {
     "WTA": "WTA 125"
    },
-   "starts": {
-    "WTA": "2027-06-07"
-   },
-   "ends": {
-    "WTA": "2027-06-13"
-   },
-   "sources": {
-    "WTA": "projected"
-   },
    "headline_tier": "WTA 125",
    "projected": true
   },
@@ -3749,6 +3786,29 @@
     "WTA": "WTA 125"
    },
    "headline_tier": "WTA 125",
+   "projected": true
+  },
+  {
+   "key": "proj:wta:1111:2026-06-08",
+   "name": "The HSBC Championships",
+   "tour": "WTA",
+   "tier": "WTA 500",
+   "venue": "London, GBR",
+   "city": "London",
+   "start": "2027-06-07",
+   "end": "2027-06-13",
+   "surface": "Grass",
+   "draw": 28,
+   "prize": 1915000,
+   "start_source": "projected",
+   "src": "api.wtatennis.com",
+   "tours": [
+    "WTA"
+   ],
+   "tiers": {
+    "WTA": "WTA 500"
+   },
+   "headline_tier": "WTA 500",
    "projected": true
   },
   {
