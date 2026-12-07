@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-07T11:46:31+00:00",
+ "generated": "2026-12-07T23:55:13+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -1327,16 +1327,16 @@
   {
    "key": "atp:865-2026",
    "espn_id": "865",
-   "name": "Next Gen ATP Finals presented by PIF",
+   "name": "Next Gen ATP Finals",
    "tour": "ATP",
    "tier": "Next Gen ATP Finals",
-   "venue": "",
-   "start": "2026-12-10",
-   "end": "2026-12-13",
-   "qualifying_start": "2026-12-08",
-   "main_draw_matches": 0,
+   "venue": "Reggio Calabria, Italy",
+   "start": "2026-12-09",
+   "end": "2026-12-10",
+   "qualifying_start": "2026-12-09",
+   "main_draw_matches": 12,
    "qualifying_matches": 0,
-   "start_source": "estimated",
+   "start_source": "drawn",
    "src": "espn",
    "tours": [
     "ATP"
@@ -1451,6 +1451,29 @@
     "WTA": "WTA 500"
    },
    "headline_tier": "WTA 500",
+   "projected": false
+  },
+  {
+   "key": "atp:970-2027",
+   "espn_id": "970",
+   "name": "Brisbane International presented by ANZ",
+   "tour": "ATP",
+   "tier": "ATP 250",
+   "venue": "",
+   "start": "2027-01-03",
+   "end": "2027-01-11",
+   "qualifying_start": "2027-01-01",
+   "main_draw_matches": 0,
+   "qualifying_matches": 0,
+   "start_source": "estimated",
+   "src": "espn",
+   "tours": [
+    "ATP"
+   ],
+   "tiers": {
+    "ATP": "ATP 250"
+   },
+   "headline_tier": "ATP 250",
    "projected": false
   },
   {
@@ -3104,9 +3127,9 @@
    "tour": "ATP",
    "tier": "ATP 1000",
    "venue": "",
-   "start": "2027-04-21",
+   "start": "2027-04-20",
    "end": "2027-05-02",
-   "qualifying_start": "2027-04-19",
+   "qualifying_start": "2027-04-18",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
    "start_source": "estimated",
@@ -6568,7 +6591,7 @@
   {
    "key": "atp:865-2027",
    "espn_id": "865",
-   "name": "Next Gen ATP Finals presented by PIF",
+   "name": "Next Gen ATP Finals",
    "tour": "ATP",
    "tier": "Next Gen ATP Finals",
    "venue": "",
