@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12T17:01:43+00:00",
+ "generated": "2026-12-13T02:07:10+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -1332,9 +1332,9 @@
    "tier": "Next Gen ATP Finals",
    "venue": "Reggio Calabria, Italy",
    "start": "2026-12-09",
-   "end": "2026-12-12",
+   "end": "2026-12-13",
    "qualifying_start": "2026-12-09",
-   "main_draw_matches": 14,
+   "main_draw_matches": 15,
    "qualifying_matches": 0,
    "start_source": "drawn",
    "src": "espn",
