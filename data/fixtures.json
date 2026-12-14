@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-13T16:13:24+00:00",
+ "generated": "2026-12-14T02:03:55+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -3149,6 +3149,15 @@
    "tiers": {
     "WTA": "WTA 125"
    },
+   "starts": {
+    "WTA": "2027-04-26"
+   },
+   "ends": {
+    "WTA": "2027-05-02"
+   },
+   "sources": {
+    "WTA": "projected"
+   },
    "headline_tier": "WTA 125",
    "projected": true
   },
@@ -3172,6 +3181,15 @@
    "tiers": {
     "WTA": "WTA 125"
    },
+   "starts": {
+    "WTA": "2027-04-26"
+   },
+   "ends": {
+    "WTA": "2027-05-02"
+   },
+   "sources": {
+    "WTA": "projected"
+   },
    "headline_tier": "WTA 125",
    "projected": true
   },
@@ -3194,6 +3212,15 @@
    ],
    "tiers": {
     "WTA": "WTA 125"
+   },
+   "starts": {
+    "WTA": "2027-04-26"
+   },
+   "ends": {
+    "WTA": "2027-05-02"
+   },
+   "sources": {
+    "WTA": "projected"
    },
    "headline_tier": "WTA 125",
    "projected": true
@@ -3726,29 +3753,6 @@
     "WTA": "WTA 125"
    },
    "headline_tier": "WTA 125",
-   "projected": true
-  },
-  {
-   "key": "proj:atp:415-2026",
-   "espn_id": "415",
-   "name": "Lib\u00e9ma Open",
-   "tour": "ATP",
-   "tier": "ATP 250",
-   "venue": "'s-Hertogenbosch, Netherlands",
-   "start": "2027-06-07",
-   "end": "2027-06-13",
-   "qualifying_start": "2026-06-06",
-   "main_draw_matches": 27,
-   "qualifying_matches": 22,
-   "start_source": "projected",
-   "src": "espn",
-   "tours": [
-    "ATP"
-   ],
-   "tiers": {
-    "ATP": "ATP 250"
-   },
-   "headline_tier": "ATP 250",
    "projected": true
   },
   {
