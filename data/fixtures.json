@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-14T17:42:14+00:00",
+ "generated": "2026-12-15T07:49:43+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -2159,29 +2159,6 @@
    "projected": false
   },
   {
-   "key": "atp:25-2027",
-   "espn_id": "25",
-   "name": "Dubai Duty Free Tennis Championships",
-   "tour": "ATP",
-   "tier": "ATP 500",
-   "venue": "",
-   "start": "2027-02-14",
-   "end": "2027-02-20",
-   "qualifying_start": "2027-02-12",
-   "main_draw_matches": 0,
-   "qualifying_matches": 0,
-   "start_source": "estimated",
-   "src": "espn",
-   "tours": [
-    "ATP"
-   ],
-   "tiers": {
-    "ATP": "ATP 500"
-   },
-   "headline_tier": "ATP 500",
-   "projected": false
-  },
-  {
    "key": "proj:atp:296-2026",
    "espn_id": "296",
    "name": "Delray Beach Open",
@@ -2343,14 +2320,37 @@
    "projected": false
   },
   {
-   "key": "atp:620-2027",
+   "key": "proj:atp:620-2026",
    "espn_id": "620",
    "name": "BCI Seguros Chile Open",
    "tour": "ATP",
    "tier": "ATP 250",
-   "venue": "",
+   "venue": "Santiago, Chile",
    "start": "2027-02-22",
    "end": "2027-02-28",
+   "qualifying_start": "2026-02-21",
+   "main_draw_matches": 27,
+   "qualifying_matches": 12,
+   "start_source": "projected",
+   "src": "espn",
+   "tours": [
+    "ATP"
+   ],
+   "tiers": {
+    "ATP": "ATP 250"
+   },
+   "headline_tier": "ATP 250",
+   "projected": true
+  },
+  {
+   "key": "atp:25-2027",
+   "espn_id": "25",
+   "name": "Dubai Duty Free Tennis Championships",
+   "tour": "ATP",
+   "tier": "ATP 500",
+   "venue": "",
+   "start": "2027-02-22",
+   "end": "2027-02-27",
    "qualifying_start": "2027-02-20",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
@@ -2587,29 +2587,6 @@
    "projected": true
   },
   {
-   "key": "atp:713-2027",
-   "espn_id": "713",
-   "name": "Miami Open presented by Itau",
-   "tour": "ATP",
-   "tier": "ATP 1000",
-   "venue": "",
-   "start": "2027-03-16",
-   "end": "2027-03-28",
-   "qualifying_start": "2027-03-14",
-   "main_draw_matches": 0,
-   "qualifying_matches": 0,
-   "start_source": "estimated",
-   "src": "espn",
-   "tours": [
-    "ATP"
-   ],
-   "tiers": {
-    "ATP": "ATP 1000"
-   },
-   "headline_tier": "ATP 1000",
-   "projected": false
-  },
-  {
    "key": "wta:902:2027-03-16",
    "name": "Miami Open presented by Ita\u00fa",
    "tour": "WTA",
@@ -2630,6 +2607,29 @@
     "WTA": "WTA 1000"
    },
    "headline_tier": "WTA 1000",
+   "projected": false
+  },
+  {
+   "key": "atp:713-2027",
+   "espn_id": "713",
+   "name": "Miami Open presented by Itau",
+   "tour": "ATP",
+   "tier": "ATP 1000",
+   "venue": "",
+   "start": "2027-03-17",
+   "end": "2027-03-28",
+   "qualifying_start": "2027-03-15",
+   "main_draw_matches": 0,
+   "qualifying_matches": 0,
+   "start_source": "estimated",
+   "src": "espn",
+   "tours": [
+    "ATP"
+   ],
+   "tiers": {
+    "ATP": "ATP 1000"
+   },
+   "headline_tier": "ATP 1000",
    "projected": false
   },
   {
@@ -3109,9 +3109,9 @@
    "tour": "ATP",
    "tier": "ATP 1000",
    "venue": "",
-   "start": "2027-04-20",
+   "start": "2027-04-21",
    "end": "2027-05-02",
-   "qualifying_start": "2027-04-18",
+   "qualifying_start": "2027-04-19",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
    "start_source": "estimated",
@@ -5576,7 +5576,7 @@
     "ATP": "2027-09-29"
    },
    "ends": {
-    "ATP": "2027-10-10"
+    "ATP": "2027-10-05"
    },
    "sources": {
     "ATP": "estimated"
