@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-18T16:24:31+00:00",
+ "generated": "2026-12-19T00:46:16+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -1671,33 +1671,24 @@
    "start_source": "official",
    "src": "api.wtatennis.com",
    "tours": [
-    "WTA"
-   ],
-   "tiers": {
-    "WTA": "Grand Slam"
-   },
-   "headline_tier": "Grand Slam",
-   "projected": false
-  },
-  {
-   "key": "atp:154-2027",
-   "espn_id": "154",
-   "name": "Australian Open",
-   "tour": "ATP",
-   "tier": "Grand Slam",
-   "venue": "",
-   "start": "2027-01-17",
-   "end": "2027-01-31",
-   "qualifying_start": "2027-01-10",
-   "main_draw_matches": 0,
-   "qualifying_matches": 0,
-   "start_source": "estimated",
-   "src": "espn",
-   "tours": [
+    "WTA",
     "ATP"
    ],
    "tiers": {
+    "WTA": "Grand Slam",
     "ATP": "Grand Slam"
+   },
+   "starts": {
+    "WTA": "2027-01-17",
+    "ATP": "2027-01-17"
+   },
+   "ends": {
+    "WTA": "2027-01-31",
+    "ATP": "2027-01-31"
+   },
+   "sources": {
+    "WTA": "official",
+    "ATP": "undrawn"
    },
    "headline_tier": "Grand Slam",
    "projected": false
