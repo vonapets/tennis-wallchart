@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21T09:11:36+00:00",
+ "generated": "2026-12-21T19:52:54+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -1519,7 +1519,7 @@
    "name": "Brisbane International presented by ANZ",
    "tour": "ATP",
    "tier": "ATP 250",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "start": "2027-01-04",
    "end": "2027-01-10",
    "qualifying_start": "2027-01-03",
@@ -3123,9 +3123,9 @@
    "tour": "ATP",
    "tier": "ATP 1000",
    "venue": "",
-   "start": "2027-04-21",
+   "start": "2027-04-20",
    "end": "2027-05-02",
-   "qualifying_start": "2027-04-19",
+   "qualifying_start": "2027-04-18",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
    "start_source": "estimated",
@@ -3344,9 +3344,9 @@
    "tour": "ATP",
    "tier": "ATP 1000",
    "venue": "",
-   "start": "2027-05-04",
+   "start": "2027-05-05",
    "end": "2027-05-16",
-   "qualifying_start": "2027-05-02",
+   "qualifying_start": "2027-05-03",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
    "start_source": "estimated",
@@ -5604,7 +5604,7 @@
     "ATP": "2027-09-29"
    },
    "ends": {
-    "ATP": "2027-10-05"
+    "ATP": "2027-10-10"
    },
    "sources": {
     "ATP": "estimated"
