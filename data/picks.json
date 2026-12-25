@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T01:29:51+00:00",
+ "generated": "2026-12-25T09:12:44+00:00",
  "method": "The 17 Sep playbook's rule, applied to the whole season instead of one quarter.",
  "caveat": "Every Challenger pick is [E] none: no individual Challenger has settled history on either venue. The ranking is a prior, not a measurement.",
  "na_premium_caveat": "83.9M vs 35.2M Kalshi median. A TIEBREAKER, not a law - the cohort is confounded with Kalshi's 11 July launch.",
@@ -1543,7 +1543,7 @@
    ],
    "start": "2027-01-04",
    "end": "2027-01-10",
-   "venue": "Brisbane, Australia",
+   "venue": "Brisbane, New Zealand",
    "projected": false,
    "benchmark": 13089791,
    "confidence": "range",
@@ -2799,6 +2799,20 @@
    "basis": "class-A Polymarket benchmark for the tier"
   },
   {
+   "name": "Chengdu Open",
+   "tier": "ATP 250",
+   "tours": [
+    "ATP"
+   ],
+   "start": "2027-09-22",
+   "end": "2027-09-28",
+   "venue": "",
+   "projected": false,
+   "benchmark": 13089791,
+   "confidence": "range",
+   "basis": "class-A Polymarket benchmark for the tier"
+  },
+  {
    "name": "Hangzhou Open",
    "tier": "ATP 250",
    "tours": [
@@ -2808,20 +2822,6 @@
    "end": "2027-09-28",
    "venue": "Hangzhou, China PR",
    "projected": true,
-   "benchmark": 13089791,
-   "confidence": "range",
-   "basis": "class-A Polymarket benchmark for the tier"
-  },
-  {
-   "name": "Chengdu Open",
-   "tier": "ATP 250",
-   "tours": [
-    "ATP"
-   ],
-   "start": "2027-09-23",
-   "end": "2027-09-29",
-   "venue": "",
-   "projected": false,
    "benchmark": 13089791,
    "confidence": "range",
    "basis": "class-A Polymarket benchmark for the tier"
@@ -2981,6 +2981,20 @@
    "basis": "class-A Polymarket benchmark for the tier"
   },
   {
+   "name": "Swiss Indoors Basel",
+   "tier": "ATP 500",
+   "tours": [
+    "ATP"
+   ],
+   "start": "2027-10-24",
+   "end": "2027-10-31",
+   "venue": "",
+   "projected": false,
+   "benchmark": 20495380,
+   "confidence": "range",
+   "basis": "class-A Polymarket benchmark for the tier"
+  },
+  {
    "name": "Erste Bank Open",
    "tier": "ATP 500",
    "tours": [
@@ -3005,20 +3019,6 @@
    "venue": "Guangzhou, CHN",
    "projected": false,
    "benchmark": 9544818,
-   "confidence": "range",
-   "basis": "class-A Polymarket benchmark for the tier"
-  },
-  {
-   "name": "Swiss Indoors Basel",
-   "tier": "ATP 500",
-   "tours": [
-    "ATP"
-   ],
-   "start": "2027-10-25",
-   "end": "2027-10-31",
-   "venue": "Basel, Switzerland",
-   "projected": true,
-   "benchmark": 20495380,
    "confidence": "range",
    "basis": "class-A Polymarket benchmark for the tier"
   },
