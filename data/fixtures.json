@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25T09:12:44+00:00",
+ "generated": "2026-12-26T01:26:56+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -1519,7 +1519,7 @@
    "name": "Brisbane International presented by ANZ",
    "tour": "ATP",
    "tier": "ATP 250",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "start": "2027-01-04",
    "end": "2027-01-10",
    "qualifying_start": "2027-01-03",
@@ -2173,6 +2173,29 @@
    "projected": false
   },
   {
+   "key": "atp:25-2027",
+   "espn_id": "25",
+   "name": "Dubai Duty Free Tennis Championships",
+   "tour": "ATP",
+   "tier": "ATP 500",
+   "venue": "",
+   "start": "2027-02-14",
+   "end": "2027-02-20",
+   "qualifying_start": "2027-02-12",
+   "main_draw_matches": 0,
+   "qualifying_matches": 0,
+   "start_source": "estimated",
+   "src": "espn",
+   "tours": [
+    "ATP"
+   ],
+   "tiers": {
+    "ATP": "ATP 500"
+   },
+   "headline_tier": "ATP 500",
+   "projected": false
+  },
+  {
    "key": "proj:atp:296-2026",
    "espn_id": "296",
    "name": "Delray Beach Open",
@@ -2334,37 +2357,14 @@
    "projected": false
   },
   {
-   "key": "proj:atp:620-2026",
+   "key": "atp:620-2027",
    "espn_id": "620",
    "name": "BCI Seguros Chile Open",
    "tour": "ATP",
    "tier": "ATP 250",
-   "venue": "Santiago, Chile",
-   "start": "2027-02-22",
-   "end": "2027-02-28",
-   "qualifying_start": "2026-02-21",
-   "main_draw_matches": 27,
-   "qualifying_matches": 12,
-   "start_source": "projected",
-   "src": "espn",
-   "tours": [
-    "ATP"
-   ],
-   "tiers": {
-    "ATP": "ATP 250"
-   },
-   "headline_tier": "ATP 250",
-   "projected": true
-  },
-  {
-   "key": "atp:25-2027",
-   "espn_id": "25",
-   "name": "Dubai Duty Free Tennis Championships",
-   "tour": "ATP",
-   "tier": "ATP 500",
    "venue": "",
    "start": "2027-02-22",
-   "end": "2027-02-27",
+   "end": "2027-02-28",
    "qualifying_start": "2027-02-20",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
@@ -3344,9 +3344,9 @@
    "tour": "ATP",
    "tier": "ATP 1000",
    "venue": "",
-   "start": "2027-05-05",
+   "start": "2027-05-04",
    "end": "2027-05-16",
-   "qualifying_start": "2027-05-03",
+   "qualifying_start": "2027-05-02",
    "main_draw_matches": 0,
    "qualifying_matches": 0,
    "start_source": "estimated",
@@ -5604,7 +5604,7 @@
     "ATP": "2027-09-29"
    },
    "ends": {
-    "ATP": "2027-10-10"
+    "ATP": "2027-10-05"
    },
    "sources": {
     "ATP": "estimated"
