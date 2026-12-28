@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:01:39+00:00",
+ "generated": "2026-12-28T09:58:16+00:00",
  "window": [
   "2026-09-18",
   "2027-12-31"
@@ -3182,15 +3182,6 @@
    "tiers": {
     "WTA": "WTA 125"
    },
-   "starts": {
-    "WTA": "2027-04-26"
-   },
-   "ends": {
-    "WTA": "2027-05-02"
-   },
-   "sources": {
-    "WTA": "projected"
-   },
    "headline_tier": "WTA 125",
    "projected": true
   },
@@ -3213,6 +3204,15 @@
    ],
    "tiers": {
     "WTA": "WTA 125"
+   },
+   "starts": {
+    "WTA": "2027-04-26"
+   },
+   "ends": {
+    "WTA": "2027-05-02"
+   },
+   "sources": {
+    "WTA": "projected"
    },
    "headline_tier": "WTA 125",
    "projected": true
@@ -3744,15 +3744,6 @@
    "tiers": {
     "WTA": "WTA 125"
    },
-   "starts": {
-    "WTA": "2027-06-07"
-   },
-   "ends": {
-    "WTA": "2027-06-13"
-   },
-   "sources": {
-    "WTA": "projected"
-   },
    "headline_tier": "WTA 125",
    "projected": true
   },
@@ -3823,29 +3814,6 @@
     "WTA": "WTA 125"
    },
    "headline_tier": "WTA 125",
-   "projected": true
-  },
-  {
-   "key": "proj:wta:1111:2026-06-08",
-   "name": "The HSBC Championships",
-   "tour": "WTA",
-   "tier": "WTA 500",
-   "venue": "London, GBR",
-   "city": "London",
-   "start": "2027-06-07",
-   "end": "2027-06-13",
-   "surface": "Grass",
-   "draw": 28,
-   "prize": 1915000,
-   "start_source": "projected",
-   "src": "api.wtatennis.com",
-   "tours": [
-    "WTA"
-   ],
-   "tiers": {
-    "WTA": "WTA 500"
-   },
-   "headline_tier": "WTA 500",
    "projected": true
   },
   {
